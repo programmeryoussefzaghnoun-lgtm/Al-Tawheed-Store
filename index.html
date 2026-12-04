@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التوحيد للساعات | الرئيسية</title>
+
+  <link rel="icon" type="image/webp" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="top-bar">
+    مرحباً بكم في متجر التوحيد للساعات — أناقة تليق بك
+  </div>
+
+  <header class="header">
+
+    <a class="logo" href="index.html" aria-label="التوحيد للساعات - الرئيسية">
+      <img src="logo.png" alt="شعار متجر التوحيد للساعات">
+      التوحيد <span>للساعات</span>
+    </a>
+
+
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">الساعات</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <label class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="homeSearch" type="search" placeholder="ابحث عن ساعة...">
+      </label>
+
+      <a class="cart-link" href="products.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>السلة</span>
+        <b id="cartCount">0</b>
+      </a>
+
+    </div>
+
+  </header>
+
+
+  <!-- SLIDER -->
+
+  <section class="hero-slider" id="home">
+
+    <div class="slides">
+
+      <div class="slide active">
+
+        <img
+          src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=1600"
+          alt="ساعة ذهبية أنيقة"
+        >
+
+        <div class="slide-overlay"></div>
+
+        <div class="slide-content">
+
+          <span class="eyebrow">أناقة التفاصيل تصنع الفرق</span>
+
+          <h1>
+            الوقت أكثر أناقة<br>
+            مع <span>التوحيد للساعات</span>
+          </h1>
+
+          <p>
+            اكتشف تشكيلتنا المختارة من الساعات الأنيقة والعصرية،
+            واجعل لكل لحظة أسلوباً خاصاً.
+          </p>
+
+          <a class="gold-btn" href="products.html">
+            تسوق الآن
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="slide">
+
+        <img
+          src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1600"
+          alt="ساعة فضية"
+        >
+
+        <div class="slide-overlay"></div>
+
+        <div class="slide-content">
+
+          <span class="eyebrow">فخامة تليق بك</span>
+
+          <h1>
+            اختر ساعتك<br>
+            <span>بأسلوبك الخاص</span>
+          </h1>
+
+          <p>
+            تصاميم مميزة تمنح إطلالتك حضوراً وأناقة.
+          </p>
+
+          <a class="gold-btn" href="products.html">
+            اكتشف المجموعة
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="slide">
+
+        <img
+          src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=1600"
+          alt="ساعة كلاسيكية"
+        >
+
+        <div class="slide-overlay"></div>
+
+        <div class="slide-content">
+
+          <span class="eyebrow">التوحيد للساعات</span>
+
+          <h1>
+            لكل لحظة<br>
+            <span>ساعة استثنائية</span>
+          </h1>
+
+          <p>
+            اكتشف مجموعتنا المختارة من الساعات الكلاسيكية والعصرية.
+          </p>
+
+          <a class="gold-btn" href="products.html">
+            تصفح المنتجات
+            <i class="fa-solid fa-arrow-left"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <button class="slider-arrow prev" id="prevSlide" aria-label="الصورة السابقة">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <button class="slider-arrow next" id="nextSlide" aria-label="الصورة التالية">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="slider-dots" id="sliderDots">
+
+      <button class="slider-dot active" data-slide="0" aria-label="الصورة الأولى"></button>
+
+      <button class="slider-dot" data-slide="1" aria-label="الصورة الثانية"></button>
+
+      <button class="slider-dot" data-slide="2" aria-label="الصورة الثالثة"></button>
+
+    </div>
+
+  </section>
+
+
+  <!-- BENEFITS -->
+
+  <section class="benefits">
+
+    <div>
+      <i class="fa-solid fa-truck-fast"></i>
+      <span>توصيل سريع</span>
+    </div>
+
+    <div>
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>تسوق بأمان</span>
+    </div>
+
+    <div>
+      <i class="fa-solid fa-gem"></i>
+      <span>تصاميم أنيقة</span>
+    </div>
+
+    <div>
+      <i class="fa-solid fa-headset"></i>
+      <span>خدمة العملاء</span>
+    </div>
+
+  </section>
+
+
+  <!-- PRODUCTS -->
+
+  <section class="products-section" id="products">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">اختر ما يناسب أناقتك</span>
+
+      <h2>
+        أحدث <span>الساعات</span>
+      </h2>
+
+      <p>
+        اكتشف أحدث منتجات متجر التوحيد للساعات
+      </p>
+
+    </div>
+
+
+    <div class="products-grid" id="productsGrid"></div>
+
+
+    <div class="load-more-container">
+
+      <a href="products.html" class="gold-btn load-more-btn">
+        عرض المزيد
+        <i class="fa-solid fa-arrow-left"></i>
+      </a>
+
+      <p class="products-count">
+        اكتشف جميع الساعات المتوفرة في المتجر
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- ABOUT -->
+
+  <section class="about-section" id="about">
+
+    <div>
+
+      <span class="eyebrow">التوحيد للساعات</span>
+
+      <h2>
+        لأن الأناقة تبدأ من <span>التفاصيل</span>
+      </h2>
+
+      <p>
+        نهتم بتقديم تشكيلة من الساعات التي تجمع بين جمال التصميم
+        وأناقة المظهر لتناسب مختلف الأذواق والمناسبات.
+      </p>
+
+    </div>
+
+    <i class="fa-regular fa-clock about-icon"></i>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer id="contact">
+
+    <a class="logo" href="index.html">
+      التوحيد <span>للساعات</span>
+    </a>
+
+    <p>أناقتك تبدأ من اختيارك.</p>
+
+    <div class="social-links">
+
+      <a href="#" aria-label="واتساب">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <a href="#" aria-label="إنستغرام">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+      <a href="#" aria-label="فيسبوك">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+    </div>
+
+    <small>
+      جميع الحقوق محفوظة © التوحيد للساعات 2026
+    </small>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

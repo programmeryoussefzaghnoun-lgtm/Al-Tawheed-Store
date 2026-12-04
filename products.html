@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>جميع المنتجات | التوحيد للساعات</title>
+
+  <link rel="icon" type="image/webp" href="logo.png.webp">
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="top-bar">
+    مرحباً بكم في متجر التوحيد للساعات
+  </div>
+
+
+  <header class="header">
+
+    <a class="logo" href="index.html" aria-label="التوحيد للساعات - الرئيسية">
+      <img src="logo.png.webp" alt="شعار متجر التوحيد للساعات">
+      التوحيد <span>للساعات</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">الرئيسية</a>
+      <a href="products.html">جميع الساعات</a>
+      <a href="index.html#about">من نحن</a>
+      <a href="index.html#contact">تواصل معنا</a>
+    </nav>
+
+    <div class="header-actions">
+
+      <label class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input
+          id="productsSearch"
+          type="search"
+          placeholder="ابحث عن ساعة..."
+        >
+      </label>
+
+      <a class="cart-link" href="#">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>السلة</span>
+        <b id="cartCount">0</b>
+      </a>
+
+    </div>
+
+  </header>
+
+
+  <main class="products-section all-products-page">
+
+    <div class="section-heading">
+
+      <span class="eyebrow">تشكيلتنا الكاملة</span>
+
+      <h2>
+        جميع <span>الساعات</span>
+      </h2>
+
+      <p>
+        اكتشف جميع المنتجات المتوفرة في متجر التوحيد للساعات
+      </p>
+
+    </div>
+
+
+    <div class="products-grid" id="allProductsGrid"></div>
+
+    <p class="products-count" id="allProductsCount"></p>
+
+  </main>
+
+
+  <footer id="contact">
+
+    <a class="logo" href="index.html">
+      التوحيد <span>للساعات</span>
+    </a>
+
+    <p>أناقتك تبدأ من اختيارك.</p>
+
+    <small>
+      جميع الحقوق محفوظة © التوحيد للساعات 2026
+    </small>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
